@@ -13,7 +13,7 @@ def speak(text):
 
 
 def temp():
-    api_key = "YOUR_API_KEY"
+    api_key = "Your_Key"
     api_address = f'http://api.openweathermap.org/data/2.5/weather?q=Chandigarh&appid={api_key}'
     json_data = requests.get(api_address).json()
 
