@@ -1,0 +1,8 @@
+pyttsx3==2.99
+SpeechRecognition==3.15.2
+pywhatkit==5.4
+pyautogui==0.9.54
+pyjokes==0.8.3
+randfacts==0.24.2
+pyaudio==0.2.14
+requests==2.32.3
